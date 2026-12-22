@@ -5,7 +5,7 @@ import Reveal from "@/components/Reveal";
 import ReservaModal from "@/components/ReservaModal";
 import Galeria from "@/components/Galeria";
 import MenuCompleto from "@/components/MenuCompleto";
-import { WA_RESERVA, PEDIDOSYA, INSTAGRAM, FACEBOOK, MAPS_Q, wa } from "@/lib/data";
+import { WA_RESERVA, INSTAGRAM, MAPS_Q, wa } from "@/lib/data";
 
 const WaIcon = () => (
   <svg viewBox="0 0 24 24" className="h-5 w-5 fill-current" aria-hidden><path d="M20.5 3.5A11.8 11.8 0 0 0 1.9 17.8L0 24l6.4-1.7A11.8 11.8 0 0 0 12 23.8h0A11.8 11.8 0 0 0 20.5 3.5ZM12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.800 1 1-3.700-.3-.4a9.800 9.800 0 1 1 8.500 4.700Zm5.400-7.300c-.3-.1-1.700-.9-2-1s-.5-.1-.7.100-.8 1-.9 1.100-.3.200-.6.100a8 8 0 0 1-4-3.500c-.3-.5.300-.5.900-1.600a.6.600 0 0 0 0-.5l-.9-2.200c-.2-.6-.5-.5-.7-.5h-.6a1.100 1.100 0 0 0-.8.400 3.300 3.300 0 0 0-1 2.500 5.800 5.800 0 0 0 1.200 3.100c.1.200 2.100 3.300 5.200 4.600 1.900.8 2.700.9 3.600.7a3.100 3.100 0 0 0 2-1.400 2.500 2.500 0 0 0 .2-1.400c-.1-.1-.3-.2-.6-.3Z" /></svg>
@@ -55,9 +55,6 @@ export default function Home() {
               <p className="mx-auto mt-5 max-w-xl text-crema/65">Precios en pesos argentinos. Pueden variar sin previo aviso.</p>
             </Reveal>
             <MenuCompleto />
-            <div className="mt-12 flex justify-center">
-              <a href={PEDIDOSYA} target="_blank" rel="noopener" className="btn btn-outline">Pedí por PedidosYa</a>
-            </div>
           </div>
         </section>
 
@@ -164,11 +161,9 @@ export default function Home() {
               </dl>
               <div className="mt-9 flex flex-col gap-3 sm:flex-row">
                 <a href="#reservar" className="btn btn-primary"><WaIcon /> Reservar por WhatsApp</a>
-                <a href={PEDIDOSYA} target="_blank" rel="noopener" className="btn btn-outline">Delivery en PedidosYa</a>
               </div>
               <div className="mt-8 flex gap-6 text-sm">
                 <a href={INSTAGRAM} target="_blank" rel="noopener" className="text-cobre underline underline-offset-4">Instagram @labodega_lacasona</a>
-                <a href={FACEBOOK} target="_blank" rel="noopener" className="text-cobre underline underline-offset-4">Facebook</a>
               </div>
             </Reveal>
             <Reveal delay={120}>
@@ -186,7 +181,7 @@ export default function Home() {
         <div className="mx-auto grid max-w-7xl gap-10 md:grid-cols-3">
           <div><Logo /><p className="mt-3 text-sm text-crema/60">Comer rico hace bien.</p></div>
           <div className="text-sm text-crema/70"><p>9 de Julio 957, Campana, Buenos Aires</p><p className="mt-1">Mar a Sáb · 19:00 a 00:00 hs</p></div>
-          <div className="flex gap-6 text-sm"><a className="hover:text-cobre" href={INSTAGRAM} target="_blank" rel="noopener">Instagram</a><a className="hover:text-cobre" href={FACEBOOK} target="_blank" rel="noopener">Facebook</a><a className="hover:text-cobre" href={PEDIDOSYA} target="_blank" rel="noopener">PedidosYa</a></div>
+          <div className="flex gap-6 text-sm"><a className="hover:text-cobre" href={INSTAGRAM} target="_blank" rel="noopener">Instagram</a></div>
         </div>
         <p className="mx-auto mt-10 max-w-7xl text-xs text-crema/40">© {new Date().getFullYear()} LA BODEGA de la casona. Todos los derechos reservados.</p>
       </footer>

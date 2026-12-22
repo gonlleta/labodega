@@ -1,9 +1,7 @@
 export const WA_BASE = "https://wa.me/5491133121111";
 export const wa = (msg: string) => `${WA_BASE}?text=${encodeURIComponent(msg)}`;
 export const WA_RESERVA = wa("¡Hola La Bodega! Quiero reservar una mesa. Somos __ personas el día __ a las __ hs.");
-export const PEDIDOSYA = "https://www.pedidosya.com.ar/restaurantes/campana";
 export const INSTAGRAM = "https://www.instagram.com/labodega_lacasona/";
-export const FACEBOOK = "https://www.facebook.com/search/top?q=La%20Bodega%20de%20la%20casona";
 export const MAPS_Q = "9 de Julio 957, Campana, Buenos Aires, Argentina";
 
 export type Foto = { src: string; alt: string; w: number; h: number };
