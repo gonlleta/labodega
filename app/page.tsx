@@ -2,6 +2,7 @@ import Image from "next/image";
 import Navbar from "@/components/Navbar";
 import Logo from "@/components/Logo";
 import Reveal from "@/components/Reveal";
+import ReservaModal from "@/components/ReservaModal";
 import Galeria from "@/components/Galeria";
 import MenuCompleto from "@/components/MenuCompleto";
 import { WA_RESERVA, PEDIDOSYA, INSTAGRAM, FACEBOOK, MAPS_Q, wa } from "@/lib/data";
@@ -20,6 +21,7 @@ export default function Home() {
   return (
     <>
       <Navbar />
+      <ReservaModal />
       <main>
         {/* HERO */}
         <section id="inicio" className="relative flex min-h-[100svh] items-end overflow-hidden md:items-center">
@@ -37,7 +39,7 @@ export default function Home() {
                 Cocina casera abundante, vinos seleccionados y noches distintas en el corazón de Campana.
               </p>
               <div className="mt-9 flex flex-col gap-3 sm:flex-row">
-                <a href={WA_RESERVA} target="_blank" rel="noopener" className="btn btn-primary"><WaIcon /> Reservar por WhatsApp</a>
+                <a href="#reservar" className="btn btn-primary"><WaIcon /> Reservar por WhatsApp</a>
                 <a href="#carta" className="btn btn-outline">Ver la carta</a>
               </div>
             </Reveal>
@@ -69,7 +71,7 @@ export default function Home() {
             </Reveal>
             <Galeria />
             <div className="mt-12 flex flex-col items-center justify-center gap-3 sm:flex-row">
-              <a href={WA_RESERVA} target="_blank" rel="noopener" className="btn btn-primary w-full sm:w-auto">Reservar mesa</a>
+              <a href="#reservar" className="btn btn-primary w-full sm:w-auto">Reservar mesa</a>
               <a href={INSTAGRAM} target="_blank" rel="noopener" className="btn btn-outline w-full sm:w-auto">Más fotos en Instagram</a>
             </div>
           </div>
@@ -161,7 +163,7 @@ export default function Home() {
                 <div><dt className="eyebrow !text-crema/50">Teléfono / WhatsApp</dt><dd className="mt-1 text-lg"><a href="tel:+5491133121111" className="hover:text-cobre">+54 11 3312-1111</a></dd></div>
               </dl>
               <div className="mt-9 flex flex-col gap-3 sm:flex-row">
-                <a href={WA_RESERVA} target="_blank" rel="noopener" className="btn btn-primary"><WaIcon /> Reservar por WhatsApp</a>
+                <a href="#reservar" className="btn btn-primary"><WaIcon /> Reservar por WhatsApp</a>
                 <a href={PEDIDOSYA} target="_blank" rel="noopener" className="btn btn-outline">Delivery en PedidosYa</a>
               </div>
               <div className="mt-8 flex gap-6 text-sm">
@@ -189,7 +191,7 @@ export default function Home() {
         <p className="mx-auto mt-10 max-w-7xl text-xs text-crema/40">© {new Date().getFullYear()} LA BODEGA de la casona. Todos los derechos reservados.</p>
       </footer>
 
-      <a href={WA_RESERVA} target="_blank" rel="noopener" aria-label="Reservar por WhatsApp"
+      <a href="#reservar" aria-label="Reservar mesa"
         className="fixed bottom-5 right-5 z-50 grid h-14 w-14 place-items-center rounded-full bg-[#25D366] text-white shadow-xl shadow-black/40 transition hover:scale-110">
         <WaIcon />
       </a>

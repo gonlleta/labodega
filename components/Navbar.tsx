@@ -23,7 +23,7 @@ export default function Navbar() {
           ))}
         </ul>
         <div className="flex items-center gap-2">
-          <a href={WA_RESERVA} target="_blank" rel="noopener" className="btn btn-primary !min-h-11 !px-5 !text-sm">Reservar mesa</a>
+          <a href="#reservar" className="btn btn-primary !min-h-11 !px-5 !text-sm">Reservar mesa</a>
           <button className="grid h-11 w-11 place-items-center md:hidden" onClick={() => setOpen(!open)} aria-expanded={open} aria-label="Menú">
             <span className="relative block h-3.5 w-6">
               <span className={`absolute left-0 h-px w-6 bg-crema transition ${open ? "top-1.5 rotate-45" : "top-0"}`} />
